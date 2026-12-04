@@ -202,5 +202,109 @@
     {
         "input": "ΣΊΣΥΦΟΣ",
         "headline": "Σ Ί Σ Υ Φ Ο Σ"
+    },
+    {
+        "input": "ab ΣΣ",
+        "headline": "Ab Σς"
+    },
+    {
+        "input": "ΟΔΟΣ ΚΑΙ ΣΟΦΙΑ",
+        "headline": "Οδος Και Σοφια"
+    },
+    {
+        "input": "ΣΑΣ ΣΑΣ",
+        "headline": "Σας Σας"
+    },
+    {
+        "input": "ΤΕΛΟΣ. ΑΡΧΗ",
+        "headline": "Τελος. Αρχη"
+    },
+    {
+        "input": "ქართული",
+        "headline": "ქართული"
+    },
+    {
+        "input": "ნაბ ქართული",
+        "headline": "ნაბ ქართული"
+    },
+    {
+        "input": "և",
+        "headline": "Եւ"
+    },
+    {
+        "input": "ﬓ",
+        "headline": "Մն"
+    },
+    {
+        "input": "ﬔ",
+        "headline": "Մե"
+    },
+    {
+        "input": "ﬕ ﬖ ﬗ",
+        "headline": "Մի Վն Մխ"
+    },
+    {
+        "input": "ᾳ",
+        "headline": "ᾼ"
+    },
+    {
+        "input": "ῳ",
+        "headline": "ῼ"
+    },
+    {
+        "input": "ᾼ",
+        "headline": "ᾼ"
+    },
+    {
+        "input": "ᾈ",
+        "headline": "ᾈ"
+    },
+    {
+        "input": "ᾳb",
+        "headline": "ᾼb"
+    },
+    {
+        "input": "ᾀ ᾐ ᾠ",
+        "headline": "ᾈ ᾘ ᾨ"
+    },
+    {
+        "input": "ᾲ ᾴ ᾷ",
+        "headline": "Ὰͅ Άͅ ᾼ͂"
+    },
+    {
+        "input": "ῂ ῄ ῇ",
+        "headline": "Ὴͅ Ήͅ ῌ͂"
+    },
+    {
+        "input": "ῲ ῴ ῷ",
+        "headline": "Ὼͅ Ώͅ ῼ͂"
+    },
+    {
+        "input": "aⅠb",
+        "headline": "Aⅰb"
+    },
+    {
+        "input": "ʼnⅧ",
+        "headline": "ʼNⅷ"
+    },
+    {
+        "input": "ΣⒶ@ς",
+        "headline": "Σⓐ@Σ"
+    },
+    {
+        "input": "ⓐⓑ",
+        "headline": "Ⓐⓑ"
+    },
+    {
+        "input": "levelⅫ",
+        "headline": "Levelⅻ"
+    },
+    {
+        "input": "ͅa",
+        "headline": "ΙA"
+    },
+    {
+        "input": "aͅ ͅb",
+        "headline": "Aͅ ΙB"
     }
 ]

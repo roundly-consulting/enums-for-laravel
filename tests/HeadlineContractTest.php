@@ -12,7 +12,7 @@ it('matches the headline contract fixture', function (): void {
         flags: JSON_THROW_ON_ERROR,
     );
 
-    expect($cases)->toHaveCount(51);
+    expect($cases)->toHaveCount(77);
 
     foreach ($cases as $case) {
         expect(Headline::of($case['input']))->toBe($case['headline'], "headline of [{$case['input']}]");
