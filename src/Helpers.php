@@ -8,11 +8,11 @@ use BackedEnum;
 use Closure;
 use Illuminate\Container\Container;
 use Illuminate\Support\Collection;
-use Illuminate\Support\Str;
 use RoundlyConsulting\Enums\Contracts\HasColor;
 use RoundlyConsulting\Enums\DataTransferObjects\EnumOption;
 use RoundlyConsulting\Enums\DataTransferObjects\EnumPresentation;
 use RoundlyConsulting\Enums\Exceptions\EnumException;
+use RoundlyConsulting\Enums\Support\Headline;
 use RoundlyConsulting\Enums\Support\LabelGroups;
 
 /**
@@ -362,16 +362,7 @@ trait Helpers
             // '0' part, so 0 came out blank and -1 collided with 1.
             $headline = (string) $backing;
         } else {
-            // Str::headline() also drops any part that is exactly '0' ('level-0' became
-            // 'Level'). A private-use code point stands in for '0' during the call: like a
-            // digit it is uncased, no capital and no separator, so the framework splits and
-            // title-cases exactly as before and only the lost '0' parts come back. A value
-            // already holding that code point keeps the plain headline.
-            $zero = "\u{E000}";
-
-            $headline = str_contains($backing, $zero)
-                ? Str::headline($backing)
-                : str_replace($zero, '0', Str::headline(str_replace('0', $zero, $backing)));
+            $headline = Headline::of($backing);
         }
 
         $translated = $translator->get($headline);

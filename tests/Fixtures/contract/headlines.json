@@ -1,0 +1,206 @@
+[
+    {
+        "input": "pending",
+        "headline": "Pending"
+    },
+    {
+        "input": "Paid",
+        "headline": "Paid"
+    },
+    {
+        "input": "hot-news",
+        "headline": "Hot News"
+    },
+    {
+        "input": "in_progress",
+        "headline": "In Progress"
+    },
+    {
+        "input": "in-progress",
+        "headline": "In Progress"
+    },
+    {
+        "input": "inProgress",
+        "headline": "In Progress"
+    },
+    {
+        "input": "InProgress",
+        "headline": "In Progress"
+    },
+    {
+        "input": "HTTPMethod",
+        "headline": "H T T P Method"
+    },
+    {
+        "input": "http_method",
+        "headline": "Http Method"
+    },
+    {
+        "input": "level-0",
+        "headline": "Level 0"
+    },
+    {
+        "input": "v1_0_0",
+        "headline": "V1 0 0"
+    },
+    {
+        "input": "v1.0",
+        "headline": "V1.0"
+    },
+    {
+        "input": "Level 0",
+        "headline": "Level 0"
+    },
+    {
+        "input": "a  b",
+        "headline": "A B"
+    },
+    {
+        "input": "  spaced  out ",
+        "headline": "Spaced Out"
+    },
+    {
+        "input": "x",
+        "headline": "X"
+    },
+    {
+        "input": "X",
+        "headline": "X"
+    },
+    {
+        "input": "already Title Case",
+        "headline": "Already Title Case"
+    },
+    {
+        "input": "snake_case_value",
+        "headline": "Snake Case Value"
+    },
+    {
+        "input": "kebab-case-value",
+        "headline": "Kebab Case Value"
+    },
+    {
+        "input": "mixed_Case-value here",
+        "headline": "Mixed Case Value Here"
+    },
+    {
+        "input": "camelCaseValue",
+        "headline": "Camel Case Value"
+    },
+    {
+        "input": "PascalCaseValue",
+        "headline": "Pascal Case Value"
+    },
+    {
+        "input": "with123digits",
+        "headline": "With123Digits"
+    },
+    {
+        "input": "123abc",
+        "headline": "123Abc"
+    },
+    {
+        "input": "1st-place",
+        "headline": "1St Place"
+    },
+    {
+        "input": "o'reilly",
+        "headline": "O'reilly"
+    },
+    {
+        "input": "ünïcödé-välüé",
+        "headline": "Ünïcödé Välüé"
+    },
+    {
+        "input": "čaká_na_platbu",
+        "headline": "Čaká Na Platbu"
+    },
+    {
+        "input": "ŽLTÁ",
+        "headline": "Ž L T Á"
+    },
+    {
+        "input": "ID",
+        "headline": "I D"
+    },
+    {
+        "input": "userID",
+        "headline": "User I D"
+    },
+    {
+        "input": "ABC",
+        "headline": "A B C"
+    },
+    {
+        "input": "a_b_c",
+        "headline": "A B C"
+    },
+    {
+        "input": "__double__",
+        "headline": "Double"
+    },
+    {
+        "input": "-lead-trail-",
+        "headline": "Lead Trail"
+    },
+    {
+        "input": "0",
+        "headline": "0"
+    },
+    {
+        "input": "00",
+        "headline": "00"
+    },
+    {
+        "input": "a0b",
+        "headline": "A0B"
+    },
+    {
+        "input": "über-cool",
+        "headline": "Über Cool"
+    },
+    {
+        "input": "foo.bar",
+        "headline": "Foo.bar"
+    },
+    {
+        "input": "foo/bar",
+        "headline": "Foo/Bar"
+    },
+    {
+        "input": "e-mail",
+        "headline": "E Mail"
+    },
+    {
+        "input": "x-y-z",
+        "headline": "X Y Z"
+    },
+    {
+        "input": "Ab-Cd_Ef Gh",
+        "headline": "Ab Cd Ef Gh"
+    },
+    {
+        "input": "tab\tsep",
+        "headline": "Tab Sep"
+    },
+    {
+        "input": "new\nline",
+        "headline": "New Line"
+    },
+    {
+        "input": "ﬁx",
+        "headline": "Fix"
+    },
+    {
+        "input": "straße",
+        "headline": "Straße"
+    },
+    {
+        "input": "ǅemal",
+        "headline": "ǅemal"
+    },
+    {
+        "input": "ΣΊΣΥΦΟΣ",
+        "headline": "Σ Ί Σ Υ Φ Ο Σ"
+    }
+]
